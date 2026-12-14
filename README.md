@@ -24,31 +24,13 @@ Sou natural de **Brasília (DF)** e estudante de **Engenharia de Software** na *
     <img src="https://shields.io" alt="Estrelas GitHub" />
   </a>
 </div>
-
 ---
 
 ### 🤖 Linguagens, Frameworks e Ferramentas
 
 <div align="left">
-  <img align="left" alt="HTML5" title="HTML5" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="CSS3" title="CSS3" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="JavaScript" title="JavaScript" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="TypeScript" title="TypeScript" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="React" title="React" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="Next.js" title="Next.js" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="Tailwind CSS" title="Tailwind CSS" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="Bootstrap" title="Bootstrap" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="Node.js" title="Node.js" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="Python" title="Python" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="Java" title="Java" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="PHP" title="PHP" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="MySQL" title="MySQL" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
-  <img align="left" alt="Git" title="Git" width="35px" style="padding-right: 12px;" src="https://jsdelivr.net" />
+  <img src="https://skillicons.dev" alt="Tecnologias" />
 </div>
-
-<br/>
-<br/>
-
 ---
 
 ### 📊 Estatísticas no GitHub
@@ -63,3 +45,6 @@ Sou natural de **Brasília (DF)** e estudante de **Engenharia de Software** na *
 <div align="center">
   <img width="100%" src="https://vercel.app" />
 </div>
+
+
+
