@@ -52,7 +52,5 @@ Sou natural de **Brasília (DF)** e estudante de **Engenharia de Software** na *
 </div>
 ```
 
-Cole isso no `README.md` do repositório `pedropaulofds`.
-
 
 
